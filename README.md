@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hello, I'm TaylorELeach512 💻
 
-<!--
-**TaylorELeach512/TaylorELeach512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer. Probably debugging something.
 
-Here are some ideas to get you started:
+I'm a hobbyist developer. Minimal code, maximal vibes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Beyond code
+
+- Big on tea
+- Weekends are for side projects and long walks
+
+## Tech I use
+
+- TypeScript & Node.js, Rust & WebAssembly, JavaScript, SQL, Swift & iOS, C++
+
+## Fun fact
+
+- ⚡ My editor config is older than some of my repos.
